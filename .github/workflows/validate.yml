@@ -26,6 +26,8 @@ jobs:
         run: npm run lint
       - name: Build frontend
         run: npm run build
+      - name: Verify canonical SEO
+        run: node scripts/verify-seo.mjs
       - name: Test frontend runtime contracts
         run: npm run test:frontend
       - name: Test backend
